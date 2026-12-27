@@ -1,0 +1,153 @@
+{
+ "show": "ta",
+ "viewer": "en",
+ "note": "Planned by curriculum.py, edited by an AI reviewer. Not yet checked by a fluent speaker.",
+ "can_say": [
+  {
+   "text": "போதும் பாட்டி!",
+   "roman": "podhum, paatti!",
+   "meaning": "Enough, Grandma!"
+  },
+  {
+   "text": "தண்ணியா?",
+   "roman": "thanniyaa?",
+   "meaning": "Water?"
+  },
+  {
+   "text": "சீக்கிரமா?",
+   "roman": "seekkiramaa?",
+   "meaning": "Quickly?"
+  },
+  {
+   "text": "சீக்கிரம் பாட்டி!",
+   "roman": "seekkiram, paatti!",
+   "meaning": "Quickly, Grandma!"
+  }
+ ],
+ "moves": [
+  {
+   "after": 3,
+   "move": "catch",
+   "level": 1,
+   "say": [
+    {
+     "lang": "show",
+     "text": "போதும்",
+     "roman": "podhum"
+    },
+    {
+     "lang": "friend",
+     "text": "means enough! He's surrendering."
+    }
+   ]
+  },
+  {
+   "after": 4,
+   "move": "crack",
+   "level": 1,
+   "say": [
+    {
+     "lang": "friend",
+     "text": "Hear that?"
+    },
+    {
+     "lang": "show",
+     "text": "போதுமா?",
+     "roman": "podhumaa?"
+    },
+    {
+     "lang": "friend",
+     "text": "That ending makes it a question!"
+    }
+   ]
+  },
+  {
+   "after": 6,
+   "move": "culture",
+   "level": 3,
+   "say": [
+    {
+     "lang": "show",
+     "text": "கொஞ்சம்",
+     "roman": "konjam"
+    },
+    {
+     "lang": "friend",
+     "text": "means a little. So, run!"
+    }
+   ]
+  },
+  {
+   "after": 7,
+   "move": "guess",
+   "level": 2,
+   "say": [
+    {
+     "lang": "show",
+     "text": "தண்ணி",
+     "roman": "thanni"
+    },
+    {
+     "lang": "friend",
+     "text": "is water! Guess how Grandma asks it?"
+    }
+   ]
+  },
+  {
+   "after": 9,
+   "move": "catch",
+   "level": 1,
+   "say": [
+    {
+     "lang": "show",
+     "text": "சீக்கிரம்",
+     "roman": "seekkiram"
+    },
+    {
+     "lang": "friend",
+     "text": "That's quickly! He's begging for his life."
+    }
+   ]
+  },
+  {
+   "after": 10,
+   "move": "swap",
+   "level": 1,
+   "say": [
+    {
+     "lang": "friend",
+     "text": "So how would you ask, quickly?"
+    },
+    {
+     "lang": "pause",
+     "sec": 1.2
+    },
+    {
+     "lang": "show",
+     "text": "சீக்கிரமா?",
+     "roman": "seekkiramaa?"
+    }
+   ]
+  },
+  {
+   "after": 13,
+   "move": "say",
+   "level": 1,
+   "say": [
+    {
+     "lang": "friend",
+     "text": "Quick, tell her enough!"
+    },
+    {
+     "lang": "pause",
+     "sec": 1.5
+    },
+    {
+     "lang": "show",
+     "text": "போதும் பாட்டி!",
+     "roman": "podhum, paatti!"
+    }
+   ]
+  }
+ ]
+}

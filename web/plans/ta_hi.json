@@ -1,0 +1,165 @@
+{
+ "show": "ta",
+ "viewer": "hi",
+ "note": "Planned by curriculum.py, edited by an AI reviewer. Not yet checked by a fluent speaker.",
+ "can_say": [
+  {
+   "text": "போதும் பாட்டி!",
+   "roman": "podhum, paatti!",
+   "meaning": "बस, दादी!"
+  },
+  {
+   "text": "தண்ணியா?",
+   "roman": "thanniyaa?",
+   "meaning": "पानी?"
+  },
+  {
+   "text": "கொஞ்சம் தண்ணி",
+   "roman": "konjam thanni",
+   "meaning": "थोड़ा पानी"
+  },
+  {
+   "text": "இரு, வரேன்!",
+   "roman": "iru, varen!",
+   "meaning": "रुको, आ रहा हूँ!"
+  }
+ ],
+ "moves": [
+  {
+   "after": 3,
+   "move": "catch",
+   "level": 1,
+   "say": [
+    {
+     "lang": "show",
+     "text": "போதும்",
+     "roman": "podhum"
+    },
+    {
+     "lang": "friend",
+     "text": "मतलब बस! बहुत हुआ!"
+    }
+   ]
+  },
+  {
+   "after": 4,
+   "move": "crack",
+   "level": 1,
+   "say": [
+    {
+     "lang": "show",
+     "text": "போதுமா?",
+     "roman": "podhumaa?"
+    },
+    {
+     "lang": "friend",
+     "text": "पीछे आ लगाओ, तो सवाल बन जाता है। जादू!"
+    }
+   ]
+  },
+  {
+   "after": 6,
+   "move": "culture",
+   "level": 1,
+   "say": [
+    {
+     "lang": "show",
+     "text": "கொஞ்சம்",
+     "roman": "konjam"
+    },
+    {
+     "lang": "friend",
+     "text": "मतलब थोड़ी सी। दादी का झूठ!"
+    }
+   ]
+  },
+  {
+   "after": 7,
+   "move": "guess",
+   "level": 1,
+   "say": [
+    {
+     "lang": "show",
+     "text": "தண்ணி",
+     "roman": "thanni"
+    },
+    {
+     "lang": "friend",
+     "text": "मतलब पानी! दादी सवाल कैसे पूछेंगी?"
+    }
+   ]
+  },
+  {
+   "after": 8,
+   "move": "catch",
+   "level": 2,
+   "say": [
+    {
+     "lang": "show",
+     "text": "இரு, வரேன்",
+     "roman": "iru, varen"
+    },
+    {
+     "lang": "friend",
+     "text": "मतलब रुको, आ रही हूँ!"
+    }
+   ]
+  },
+  {
+   "after": 10,
+   "move": "swap",
+   "level": 1,
+   "say": [
+    {
+     "lang": "friend",
+     "text": "अब तुम बनाओ, थोड़ा पानी?"
+    },
+    {
+     "lang": "pause",
+     "sec": 1.0
+    },
+    {
+     "lang": "show",
+     "text": "கொஞ்சம் தண்ணி",
+     "roman": "konjam thanni"
+    }
+   ]
+  },
+  {
+   "after": 12,
+   "move": "catch",
+   "level": 3,
+   "say": [
+    {
+     "lang": "show",
+     "text": "அப்பாடா",
+     "roman": "appaadaa"
+    },
+    {
+     "lang": "friend",
+     "text": "यानी, जान बची!"
+    }
+   ]
+  },
+  {
+   "after": 13,
+   "move": "say",
+   "level": 1,
+   "say": [
+    {
+     "lang": "friend",
+     "text": "जल्दी, दादी को रोको!"
+    },
+    {
+     "lang": "pause",
+     "sec": 1.5
+    },
+    {
+     "lang": "show",
+     "text": "போதும் பாட்டி!",
+     "roman": "podhum, paatti!"
+    }
+   ]
+  }
+ ]
+}
