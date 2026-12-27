@@ -1,0 +1,76 @@
+:root{--wall:#24473f;--wall2:#1b3730;--sofa:#a63d2f;--sofa2:#86301f;--gold:#f2b33d;--ink:#fff3d6;--dark:#2b1a17;--f:"Nirmala UI","Noto Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--wall2);color:var(--ink);font:17px/1.45 var(--f)}
+main{max-width:1120px;margin:auto;padding:16px}
+.room{position:relative;background:linear-gradient(var(--wall) 78%,#5b3524 78%);border-radius:18px;overflow:hidden;padding:26px 0 0}
+.lamp{position:absolute;right:-60px;top:-40px;width:380px;height:460px;background:radial-gradient(closest-side,#f2b33d66,transparent);pointer-events:none}
+.tv{position:relative;width:min(68%,calc((100vh - 330px)*1.78));min-width:290px;margin:auto;border:12px solid #15100f;border-radius:14px;box-shadow:0 0 90px #f4c76840;background:#15100f}
+.tv svg{display:block;width:100%;border-radius:4px}
+.subs{position:absolute;left:0;right:0;bottom:4%;margin:0;text-align:center;font-size:clamp(14px,2vw,21px);font-weight:600}
+.subs:not(:empty){text-shadow:0 0 4px #000,0 0 4px #000,0 2px 3px #000}
+.sofa{position:relative;height:170px;margin-top:14px}
+.back{position:absolute;left:12%;right:12%;bottom:-20px;height:118px;border-radius:34px 34px 0 0;background:linear-gradient(90deg,transparent 49.7%,var(--sofa2) 49.7% 50.3%,transparent 50.3%),var(--sofa);box-shadow:inset 0 12px 0 #bd4e3d}
+.head{position:absolute;bottom:58px;width:92px;height:100px;border-radius:48% 48% 40% 40%;transition:transform .45s cubic-bezier(.3,1.3,.5,1)}
+.you{left:32%;background:var(--dark)}
+.friend{right:32%;background:var(--gold);transform-origin:50% 100%}
+.friend::before{content:"";position:absolute;top:-20px;left:28px;width:36px;height:34px;border-radius:50%;background:var(--gold)}
+.friend.talk{transform:translateX(-46px) rotate(-13deg)}
+.bubble{position:absolute;z-index:3;right:14%;bottom:150px;max-width:min(400px,60%);margin:0;padding:10px 18px;border-radius:20px 20px 20px 4px;background:var(--ink);color:var(--dark);font-size:21px;font-weight:600;box-shadow:0 6px 20px #0006;animation:pop .25s}
+.bubble em{font-style:normal;color:#a62a1a}
+.card{position:absolute;z-index:2;left:3%;top:34%;display:grid;gap:2px;padding:12px 18px;border-radius:12px;background:var(--gold);color:var(--dark);animation:pop .25s}
+.card b{font-size:30px;line-height:1.25}.card i{font-size:16px}.card span{font-weight:700}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding:18px 4px 8px}
+.play{font:700 19px var(--f);min-width:112px;padding:12px 24px;border:0;border-radius:12px;background:var(--gold);color:var(--dark);cursor:pointer}
+.play:hover{background:#ffc75a}
+.sentence{margin:0;font-size:20px;flex:1 1 430px}
+select{font:700 19px var(--f);color:var(--gold);background:var(--wall);border:0;border-bottom:3px solid var(--gold);padding:5px 6px;border-radius:6px 6px 0 0;cursor:pointer}
+option{color:var(--ink)}
+.chat{display:flex;align-items:center;border:0;padding:0;margin:0}
+.chat legend{float:left;margin-right:10px;padding:0}
+.chat label{cursor:pointer}.chat input{position:absolute;opacity:0}
+.chat span{display:block;padding:8px 14px;background:var(--wall)}
+.chat label:first-of-type span{border-radius:10px 0 0 10px}.chat label:last-of-type span{border-radius:0 10px 10px 0}
+.chat input:checked+span{background:var(--ink);color:var(--dark);font-weight:700}
+:focus-visible,.chat input:focus-visible+span{outline:3px solid #8fd0e0;outline-offset:2px}
+.subtoggle{cursor:pointer}
+.bar input{width:100%;accent-color:var(--gold)}
+.note{margin:8px 4px;padding:10px 14px;border-left:4px solid var(--gold);background:var(--wall)}
+.recap h2{font-size:22px;margin:18px 4px 8px}
+.recap ul{list-style:none;display:flex;flex-wrap:wrap;gap:12px;padding:0;margin:0}
+.recap li{flex:1 1 220px;padding:14px 18px;border-radius:12px;background:var(--wall)}
+.recap b{display:block;font-size:26px;color:var(--gold)}
+.recap p{margin:8px 0 0;padding-top:8px;border-top:1px solid #ffffff2e}
+/* the scene: #tv[data-act] picks the pose */
+#offtitle{font:700 44px var(--f);fill:#f2b33d}#offsub{font:22px var(--f);fill:#fff3d6}
+#tv g,#tv path{transition:transform .8s ease,opacity .4s}
+#tv .mouth,#ladle,#granglass,#boyglass,#hand,#steam,#sweat,#chilli,#sweets{opacity:0}
+.face{fill:#a8683f;transition:fill 1.6s}
+.bob{animation:breathe 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+#boy .bob{animation-delay:-1.5s}
+@keyframes breathe{50%{transform:scaleY(1.012)}}
+#tv[data-say=G] #gran .mouth,#tv[data-say=B] #boy .mouth{opacity:1;animation:talk .24s infinite alternate;transform-box:fill-box;transform-origin:center}
+#tv[data-say=G] #gran .smile,#tv[data-say=B] #boy .smile{opacity:0}
+@keyframes talk{from{transform:scaleY(.35)}}
+#tv[data-act=serve] #ladle{opacity:1;animation:scoop 1.3s ease-in-out infinite alternate}
+@keyframes scoop{from{transform:translate(-14px,-24px)}to{transform:translate(4px,14px)}}
+#tv[data-act=refuse] #hand{opacity:1;animation:wag .3s infinite alternate}
+@keyframes wag{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+#tv[data-act=smell] #boy{transform:translate(-24px,10px)}
+#tv[data-act=eat] #chilli,#tv[data-act=burn] #chilli{opacity:1}
+#tv[data-act=eat] #chilli{transform:translate(20px,-90px)}
+#tv.hot .face{fill:#d8432b}#tv.hot #sweat{opacity:1}
+#tv[data-act=panic] #steam,#tv[data-act=leave] #steam{opacity:1;animation:wag .18s infinite alternate}
+#tv[data-act=panic] #boy,#tv[data-act=leave] #boy{animation:shake .14s infinite alternate}
+@keyframes shake{from{transform:translateX(-4px)}to{transform:translateX(4px)}}
+#gran{transition-duration:2s!important}
+#tv.away #gran{transform:translateX(-430px)}
+#tv[data-act=return] #granglass{opacity:1}
+#tv[data-act=drink] #boyglass{opacity:1}
+#tv[data-act=sweet] #sweets{opacity:1}#tv[data-act=sweet] #food{opacity:0}
+#tv.on #offair{opacity:0}
+@media(max-width:700px){.tv{width:94%}.sofa{height:130px}.head{scale:.75}.you{left:22%}.friend{right:22%}.bubble{right:4%;bottom:124px;font-size:17px;max-width:80%}.card{top:4%;padding:8px 12px}.card b{font-size:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#food{transform-box:fill-box;transform-origin:50% 100%}
+#tv[data-act=refuse] #food,#tv.piled #food{transform:scale(1.35,1.9)}

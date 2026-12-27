@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Binge Learn (prototype)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect y='12' width='32' height='16' rx='6' fill='%23a63d2f'/><circle cx='11' cy='11' r='6' fill='%232b1a17'/><circle cx='21' cy='11' r='6' fill='%23f2b33d'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="room" id="room" aria-label="A living room with a television">
+    <div class="lamp" aria-hidden="true"></div>
+    <div class="tv">
+      <svg id="tv" viewBox="0 0 960 540" role="img" aria-label="Animated scene: a grandmother serving food to her grandson">
+        <rect width="960" height="540" fill="#f4c768"/>
+        <g fill="#eab54e"><circle cx="90" cy="70" r="26"/><circle cx="250" cy="70" r="26"/><circle cx="410" cy="70" r="26"/><circle cx="570" cy="70" r="26"/><circle cx="730" cy="70" r="26"/><circle cx="890" cy="70" r="26"/></g>
+        <rect y="150" width="960" height="12" fill="#b8562f"/>
+        <g transform="translate(640 178)"><rect width="230" height="130" rx="6" fill="#7fb6a8"/><path d="M115 0v130M0 65h230" stroke="#fff3d6" stroke-width="8"/><rect width="230" height="130" rx="6" fill="none" stroke="#fff3d6" stroke-width="12"/></g>
+        <g transform="translate(70 200)"><rect width="200" height="10" fill="#8a3f24"/><rect x="14" y="-44" width="34" height="44" rx="6" fill="#c9d6cf"/><rect x="62" y="-56" width="38" height="56" rx="6" fill="#2f6f62"/><rect x="114" y="-38" width="30" height="38" rx="6" fill="#d9682f"/><rect x="156" y="-48" width="30" height="48" rx="6" fill="#c9d6cf"/></g>
+
+        <g id="gran"><g class="bob">
+          <path d="M190 540c0-130 30-200 110-200s112 70 112 200z" fill="#8c2f4b"/>
+          <path d="M240 352c50 40 100 100 130 188h-60c-10-80-40-130-90-160z" fill="#e79a2e"/>
+          <circle cx="300" cy="268" r="68" fill="#b87449"/>
+          <path d="M230 268c-6-60 30-88 72-88s76 30 68 86c-14-34-40-48-68-48s-58 14-72 50z" fill="#e8e4dc"/>
+          <circle cx="238" cy="206" r="26" fill="#e8e4dc"/>
+          <circle cx="302" cy="232" r="5" fill="#a8261c"/>
+          <g fill="none" stroke="#3a2620" stroke-width="4"><circle cx="282" cy="264" r="17"/><circle cx="332" cy="264" r="17"/><path d="M299 264h16"/></g>
+          <g class="eyes" fill="#2b1a17"><circle cx="286" cy="265" r="5"/><circle cx="336" cy="265" r="5"/></g>
+          <g class="mouth"><ellipse cx="312" cy="303" rx="15" ry="8" fill="#5a1f1c"/></g>
+          <path class="smile" d="M296 299q16 14 32 0" fill="none" stroke="#5a1f1c" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <g id="ladle"><path d="M385 420l95-44" stroke="#b87449" stroke-width="26" stroke-linecap="round"/><path d="M478 378l46 6" stroke="#6d7a78" stroke-width="9" stroke-linecap="round"/><path d="M516 374a22 22 0 0 0 44 4z" fill="#6d7a78"/></g>
+        <g id="granglass"><path d="M385 430l80-20" stroke="#b87449" stroke-width="26" stroke-linecap="round"/><path d="M456 366h40l-6 56h-28z" fill="#bfe3ea"/></g>
+        </g>
+
+        <g id="boy"><g class="bob">
+          <path d="M560 540c0-110 40-170 116-170s116 60 116 170z" fill="#2f6f62"/>
+          <circle class="face" cx="676" cy="296" r="66"/>
+          <path d="M608 296c-10-66 28-92 72-90 48 2 74 34 64 88-10-26-24-40-46-44-30 8-66 6-90 46z" fill="#2b1a17"/>
+          <g class="eyes" fill="#2b1a17"><ellipse cx="652" cy="294" rx="6" ry="7"/><ellipse cx="698" cy="294" rx="6" ry="7"/></g>
+          <g class="mouth"><ellipse cx="674" cy="332" rx="15" ry="9" fill="#5a1f1c"/></g>
+          <path class="smile" d="M658 328q16 14 32 0" fill="none" stroke="#5a1f1c" stroke-width="5" stroke-linecap="round"/>
+          <g id="sweat" fill="#8fd0e0"><path d="M612 262q-10 16 0 22q10-6 0-22z"/><path d="M742 258q-10 16 0 22q10-6 0-22z"/></g>
+          <g id="steam" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"><path d="M598 250q-22-14-8-34t-10-34"/><path d="M754 250q22-14 8-34t10-34"/></g>
+        </g>
+        <path id="hand" d="M600 470c-16-30-24-56-22-84" stroke="#a8683f" stroke-width="26" stroke-linecap="round" fill="none"/>
+        <g id="boyglass"><path d="M760 470c10-40-10-90-50-112" stroke="#a8683f" stroke-width="26" stroke-linecap="round" fill="none"/><path d="M670 318h44l-6 58h-32z" fill="#bfe3ea"/></g>
+        </g>
+
+        <rect y="462" width="960" height="78" fill="#8a3f24"/><rect y="462" width="960" height="10" fill="#a9532f"/>
+        <ellipse cx="560" cy="476" rx="112" ry="20" fill="#dfe6e2"/><ellipse cx="560" cy="472" rx="92" ry="14" fill="#c9d6cf"/>
+        <g id="food"><path d="M500 470q60-70 120 0z" fill="#fff3d6"/><path d="M526 452q34-26 66 0-34 14-66 0z" fill="#d9682f"/></g>
+        <path id="chilli" d="M590 446q34-22 48-6 6 8-4 8-24-6-40 8z" fill="#d3261b"/>
+        <g id="sweets" fill="#f08c1e"><circle cx="528" cy="448" r="24"/><circle cx="576" cy="448" r="24"/><circle cx="552" cy="414" r="24"/></g>
+        <g id="offair"><rect width="960" height="540" fill="#1c1311"/><text x="480" y="262" text-anchor="middle" id="offtitle"></text><text x="480" y="308" text-anchor="middle" id="offsub"></text></g>
+      </svg>
+      <p class="subs" id="subs" aria-live="off"></p>
+    </div>
+    <div class="card" id="card" hidden><b id="cardword"></b><i id="cardroman"></i><span id="cardmean"></span></div>
+    <div class="sofa">
+      <div class="head you" aria-hidden="true"></div>
+      <div class="head friend" id="friend" aria-hidden="true"></div>
+      <p class="bubble" id="bubble" aria-live="polite" hidden></p>
+      <div class="back" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Controls">
+    <button id="play" class="play">Play</button>
+    <p class="sentence">I'm watching in <select id="show" aria-label="Show language"></select> with a friend who speaks <select id="viewer" aria-label="Friend's language"></select></p>
+    <fieldset class="chat"><legend>Friend is</legend>
+      <label><input type="radio" name="level" value="1"><span>Quiet</span></label>
+      <label><input type="radio" name="level" value="2" checked><span>Normal</span></label>
+      <label><input type="radio" name="level" value="3"><span>Talkative</span></label>
+    </fieldset>
+    <label class="subtoggle"><input type="checkbox" id="subson"> Subtitles</label>
+  </section>
+  <div class="bar"><input type="range" id="seek" min="0" max="100" step="0.1" value="0" aria-label="Position in the scene"></div>
+  <p class="note" id="note" hidden></p>
+  <section class="recap" id="recap" hidden><h2 id="recaptitle">Words you picked up</h2><ul id="recaplist"></ul></section>
+</main>
+<script type="module" src="player.js"></script>
+</body>
+</html>
