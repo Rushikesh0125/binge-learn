@@ -1,0 +1,113 @@
+{
+  "title": "Just a Little Chilli",
+  "scene": [
+    {"who": "G", "act": "serve", "pause": 1.2, "en": "Come, sit! I made your favourite."},
+    {"who": "B", "act": "smell", "pause": 1.0, "en": "Wow, Grandma! It smells amazing."},
+    {"who": "G", "act": "serve", "pause": 1.6, "en": "Have some more."},
+    {"who": "B", "act": "refuse", "pause": 5.2, "en": "Enough, Grandma! Enough!"},
+    {"who": "G", "act": "serve", "pause": 6.0, "en": "Enough? You haven't eaten anything!"},
+    {"who": "B", "act": "eat", "pause": 1.6, "en": "What is this red thing?"},
+    {"who": "G", "act": "burn", "pause": 4.6, "en": "Nothing. Just a little chilli."},
+    {"who": "B", "act": "panic", "pause": 5.8, "en": "Water! Water!"},
+    {"who": "G", "act": "leave", "pause": 4.6, "en": "Water? Wait, I'm coming."},
+    {"who": "B", "act": "panic", "pause": 5.2, "en": "Quickly, Grandma! Quickly!"},
+    {"who": "G", "act": "return", "pause": 6.0, "en": "Quickly, quickly! Everyone is always in a hurry."},
+    {"who": "G", "act": "drink", "pause": 6.6, "en": "Here, water."},
+    {"who": "B", "act": "relief", "pause": 4.8, "en": "Ah... enough."},
+    {"who": "G", "act": "sweet", "pause": 6.2, "en": "Enough? Good. Now have some sweets!"}
+  ],
+  "cues": [
+    {"id": "teach_enough", "word": "enough", "kind": "teach", "after": 3, "level": 1},
+    {"id": "fact_enough", "word": "enough", "kind": "fact", "after": 4, "level": 2},
+    {"id": "react_chilli", "word": null, "kind": "react", "after": 6, "level": 3},
+    {"id": "teach_water", "word": "water", "kind": "teach", "after": 7, "level": 1},
+    {"id": "teach_quick", "word": "quick", "kind": "teach", "after": 9, "level": 1},
+    {"id": "fact_quick", "word": "quick", "kind": "fact", "after": 10, "level": 2},
+    {"id": "fact_water", "word": "water", "kind": "fact", "after": 11, "level": 2},
+    {"id": "recall_quick", "word": "quick", "kind": "recall", "after": 10, "level": 3},
+    {"id": "recall_water", "word": "water", "kind": "recall", "after": 11, "level": 2},
+    {"id": "recall_enough", "word": "enough", "kind": "recall", "after": 12, "level": 3}
+  ],
+  "langs": {
+    "ta": {
+      "facts": {"enough": {"en": "You can shout it to stop a fight, too!", "hi": "झगड़ा रोकने के लिए भी यही बोलते हैं!"}, "water": {"en": "It's also slang for alcohol!", "hi": "मज़ाक में शराब को भी यही कहते हैं!"}, "quick": {"en": "It can also mean soon.", "hi": "इसका मतलब 'जल्द ही' भी होता है।"}},
+      "name": "Tamil", "native": "தமிழ்", "tts": "ta-IN",
+      "cast": {"G": "meenakshi_ta_narration", "B": "vijay_ta_narration", "F": "nila_ta_customer"},
+      "words": {"enough": ["போதும்", "pōdhum", "podhum"], "water": ["தண்ணி", "thanni", "thanni"], "quick": ["சீக்கிரம்", "seekkiram", "seekkiram"]},
+      "lines": ["வா, உக்காரு! உனக்குப் பிடிச்சதை செஞ்சிருக்கேன்.", "ஆஹா, பாட்டி! வாசனை சூப்பரா இருக்கு.", "இன்னும் கொஞ்சம் சாப்பிடு.", "போதும் பாட்டி! போதும்!", "போதுமா? நீ ஒண்ணுமே சாப்பிடலையே!", "இது என்ன, சிவப்பா இருக்கு?", "ஒண்ணும் இல்ல. கொஞ்சம் மிளகாய், அவ்வளவுதான்.", "தண்ணி! தண்ணி!", "தண்ணியா? இரு, வரேன்.", "சீக்கிரம் பாட்டி! சீக்கிரம்!", "சீக்கிரம், சீக்கிரம்! எல்லாருக்கும் எப்பவும் அவசரம்தான்.", "இந்தா, தண்ணி.", "அப்பாடா... போதும்.", "போதுமா? சரி. இப்போ ஸ்வீட் சாப்பிடு!"],
+      "r": {"teach_enough": "அப்படின்னா போதும். ஆனா பாட்டி கேக்க மாட்டாங்க!", "teach_water": "அப்படின்னா தண்ணி. பாவம்!", "teach_quick": "அப்படின்னா சீக்கிரம்!", "recall_quick": "பாரு, மறுபடியும்!", "recall_water": "இது உனக்கே தெரியும்!", "recall_enough": "இப்பவாவது கேப்பாங்களா?", "react_chilli": "கொஞ்சமாம்!", "same": "நம்ம வார்த்தை மாதிரியே இருக்கு!"}
+    },
+    "hi": {
+      "facts": {"enough": {"en": "It also means just. Not the bus, though!", "ta": "இதுக்கு 'மட்டும்'னு கூட அர்த்தம் இருக்கு."}, "water": {"en": "In Hindi, turning to water means dying of embarrassment!", "ta": "ஹிந்தில, தண்ணி ஆயிட்டான்னு சொன்னா, ரொம்ப வெட்கப்பட்டுட்டான்னு அர்த்தம்!"}, "quick": {"en": "It also means early.", "ta": "சீக்கிரம் எழுந்திருக்கிறதுக்கும் இதேதான்!"}},
+      "name": "Hindi", "native": "हिन्दी", "tts": "hi-IN",
+      "cast": {"G": "shilpa_hi_narration", "B": "rahul_hi_conversational", "F": "shalini_hi_companion"},
+      "words": {"enough": ["बस", "bas", "bas"], "water": ["पानी", "pānī", "paani"], "quick": ["जल्दी", "jaldī", "jaldi"]},
+      "lines": ["आओ, बैठो! तुम्हारी पसंद का खाना बनाया है।", "वाह दादी! क्या खुशबू है।", "थोड़ा और लो।", "बस दादी! बस!", "बस? तुमने तो कुछ खाया ही नहीं!", "ये लाल-लाल क्या है?", "कुछ नहीं। बस ज़रा सी मिर्च है।", "पानी! पानी!", "पानी? रुको, आ रही हूँ।", "जल्दी दादी! जल्दी!", "जल्दी, जल्दी! सबको हमेशा जल्दी रहती है।", "ये लो, पानी।", "आह... बस।", "बस? अच्छा। अब मिठाई खाओ!"],
+      "r": {"teach_enough": "मतलब बस। पर दादी कहाँ मानेंगी!", "teach_water": "मतलब पानी। बेचारा!", "teach_quick": "मतलब जल्दी!", "recall_quick": "देखा, फिर से!", "recall_water": "ये तो अब तुम्हें पता है!", "recall_enough": "इस बार मानेंगी क्या?", "react_chilli": "ज़रा सी, हाँ!", "same": "अरे, ये तो हमारे जैसा ही है!"}
+    },
+    "te": {
+      "name": "Telugu", "native": "తెలుగు", "tts": "te-IN",
+      "cast": {"G": "lavanya_te_narration", "B": "tarun_te_narration", "F": "sravani_te_companion"},
+      "words": {"enough": ["చాలు", "chālu", "chaalu"], "water": ["నీళ్ళు", "nīḷḷu", "neellu"], "quick": ["త్వరగా", "tvaragā", "tvaragaa"]},
+      "lines": ["రా, కూర్చో! నీకు ఇష్టమైనది చేశాను.", "ఆహా అమ్మమ్మా! వాసన అదిరిపోయింది.", "ఇంకొంచెం తిను.", "చాలు అమ్మమ్మా! చాలు!", "చాలా? నువ్వు ఏమీ తినలేదు!", "ఈ ఎర్రగా ఉన్నది ఏంటి?", "ఏం లేదు. కొంచెం మిరపకాయ, అంతే.", "నీళ్ళు! నీళ్ళు!", "నీళ్ళా? ఉండు, వస్తున్నా.", "త్వరగా అమ్మమ్మా! త్వరగా!", "త్వరగా, త్వరగా! అందరికీ ఎప్పుడూ తొందరే.", "ఇదిగో, నీళ్ళు.", "హమ్మయ్య... చాలు.", "చాలా? సరే. ఇప్పుడు స్వీట్ తిను!"],
+      "r": {"teach_enough": "అంటే చాలు. కానీ అమ్మమ్మ వింటుందా!", "teach_water": "అంటే నీళ్ళు. పాపం!", "teach_quick": "అంటే త్వరగా!", "recall_quick": "చూశావా, మళ్ళీ!", "recall_water": "ఇది నీకు తెలుసు!", "recall_enough": "ఈసారైనా వింటుందా?", "react_chilli": "కొంచెమేనట!", "same": "అరే, మన మాటలాగే ఉంది!"}
+    },
+    "kn": {
+      "name": "Kannada", "native": "ಕನ್ನಡ", "tts": "kn-IN",
+      "cast": {"G": "suchitra_kn_narration", "B": "chetan_kn_conversation", "F": "chaitra_kn_conversation"},
+      "words": {"enough": ["ಸಾಕು", "sāku", "saaku"], "water": ["ನೀರು", "nīru", "neeru"], "quick": ["ಬೇಗ", "bēga", "bega"]},
+      "lines": ["ಬಾ, ಕೂತ್ಕೋ! ನಿನಗೆ ಇಷ್ಟವಾದದ್ದು ಮಾಡಿದ್ದೀನಿ.", "ಆಹಾ ಅಜ್ಜಿ! ಎಷ್ಟು ಒಳ್ಳೆ ವಾಸನೆ.", "ಇನ್ನೂ ಸ್ವಲ್ಪ ತಿನ್ನು.", "ಸಾಕು ಅಜ್ಜಿ! ಸಾಕು!", "ಸಾಕಾ? ನೀನು ಏನೂ ತಿಂದೇ ಇಲ್ಲ!", "ಇದೇನು, ಕೆಂಪಗಿದೆ?", "ಏನಿಲ್ಲ. ಸ್ವಲ್ಪ ಮೆಣಸಿನಕಾಯಿ, ಅಷ್ಟೇ.", "ನೀರು! ನೀರು!", "ನೀರಾ? ಇರು, ಬಂದೆ.", "ಬೇಗ ಅಜ್ಜಿ! ಬೇಗ!", "ಬೇಗ, ಬೇಗ! ಎಲ್ಲರಿಗೂ ಯಾವಾಗಲೂ ಅವಸರ.", "ತಗೋ, ನೀರು.", "ಅಬ್ಬಾ... ಸಾಕು.", "ಸಾಕಾ? ಸರಿ. ಈಗ ಸಿಹಿ ತಿನ್ನು!"],
+      "r": {"teach_enough": "ಅಂದರೆ ಸಾಕು. ಆದರೆ ಅಜ್ಜಿ ಕೇಳಲ್ಲ!", "teach_water": "ಅಂದರೆ ನೀರು. ಪಾಪ!", "teach_quick": "ಅಂದರೆ ಬೇಗ!", "recall_quick": "ನೋಡು, ಮತ್ತೆ!", "recall_water": "ಇದು ನಿನಗೆ ಗೊತ್ತು!", "recall_enough": "ಈ ಸಲ ಕೇಳ್ತಾರಾ?", "react_chilli": "ಸ್ವಲ್ಪ ಅಂತೆ!", "same": "ಅರೆ, ನಮ್ಮ ಪದದ ಹಾಗೇ ಇದೆ!"}
+    },
+    "ml": {
+      "name": "Malayalam", "native": "മലയാളം", "tts": "ml-IN",
+      "cast": {"G": "nimisha_ml_companion", "B": "midhun_ml_companion", "F": "anagha_ml_companion"},
+      "words": {"enough": ["മതി", "mathi", "mathi"], "water": ["വെള്ളം", "veḷḷam", "vellam"], "quick": ["വേഗം", "vēgam", "vegam"]},
+      "lines": ["വാ, ഇരിക്ക്! നിനക്ക് ഇഷ്ടമുള്ളത് ഉണ്ടാക്കിയിട്ടുണ്ട്.", "ആഹാ അമ്മൂമ്മേ! നല്ല മണം.", "കുറച്ചുകൂടി കഴിക്ക്.", "മതി അമ്മൂമ്മേ! മതി!", "മതിയോ? നീ ഒന്നും കഴിച്ചില്ലല്ലോ!", "ഈ ചുവന്നത് എന്താ?", "ഒന്നുമില്ല. കുറച്ച് മുളക്, അത്രേയുള്ളൂ.", "വെള്ളം! വെള്ളം!", "വെള്ളമോ? നിൽക്ക്, ദാ വരുന്നു.", "വേഗം അമ്മൂമ്മേ! വേഗം!", "വേഗം, വേഗം! എല്ലാവർക്കും എപ്പോഴും തിരക്കാ.", "ഇന്നാ, വെള്ളം.", "ഹാവൂ... മതി.", "മതിയോ? ശരി. ഇനി മധുരം കഴിക്ക്!"],
+      "r": {"teach_enough": "എന്നു വെച്ചാൽ മതി. പക്ഷേ അമ്മൂമ്മ കേൾക്കില്ല!", "teach_water": "എന്നു വെച്ചാൽ വെള്ളം. പാവം!", "teach_quick": "എന്നു വെച്ചാൽ വേഗം!", "recall_quick": "കണ്ടോ, വീണ്ടും!", "recall_water": "ഇത് നിനക്കറിയാം!", "recall_enough": "ഇത്തവണ കേൾക്കുമോ?", "react_chilli": "കുറച്ചാണത്രേ!", "same": "ഇത് നമ്മുടെ വാക്ക് പോലെ തന്നെ!"}
+    },
+    "mr": {
+      "name": "Marathi", "native": "मराठी", "tts": "mr-IN",
+      "cast": {"G": "rupali_mr_stories", "B": "nilesh_mr_conversation", "F": "ishita_mr_conversational"},
+      "words": {"enough": ["पुरे", "purē", "pure"], "water": ["पाणी", "pāṇī", "paani"], "quick": ["लवकर", "lavkar", "lavkar"]},
+      "lines": ["ये, बस! तुझ्या आवडीचं केलंय.", "वा आजी! काय मस्त वास आहे.", "अजून थोडं घे.", "पुरे आजी! पुरे!", "पुरे? तू तर काहीच खाल्लं नाहीस!", "हे लाल काय आहे?", "काही नाही. थोडीशी मिरची आहे.", "पाणी! पाणी!", "पाणी? थांब, आले.", "लवकर आजी! लवकर!", "लवकर, लवकर! सगळ्यांना नेहमी घाई असते.", "हे घे, पाणी.", "हुश्श... पुरे.", "पुरे? बरं. आता गोड खा!"],
+      "r": {"teach_enough": "म्हणजे पुरे. पण आजी ऐकणार नाही!", "teach_water": "म्हणजे पाणी. बिचारा!", "teach_quick": "म्हणजे लवकर!", "recall_quick": "बघ, परत!", "recall_water": "हे तर तुला माहीत आहे!", "recall_enough": "या वेळी ऐकेल का?", "react_chilli": "थोडीशी म्हणे!", "same": "अरे, हे तर आपल्यासारखंच आहे!"}
+    },
+    "bn": {
+      "name": "Bengali", "native": "বাংলা", "tts": "bn-IN",
+      "cast": {"G": "roopa_bn_conversational", "B": "arnab_bn_conversation", "F": "roopa_bn_conversational"},
+      "words": {"enough": ["ব্যস", "byās", "bas"], "water": ["জল", "jol", "jol"], "quick": ["তাড়াতাড়ি", "tāṛātāṛi", "taratari"]},
+      "lines": ["আয়, বোস! তোর পছন্দের রান্না করেছি।", "বাহ্ ঠাকুমা! কী দারুণ গন্ধ।", "আর একটু নে।", "ব্যস ঠাকুমা! ব্যস!", "ব্যস? তুই তো কিছুই খেলি না!", "এই লাল জিনিসটা কী?", "কিছু না। একটুখানি লঙ্কা।", "জল! জল!", "জল? দাঁড়া, আসছি।", "তাড়াতাড়ি ঠাকুমা! তাড়াতাড়ি!", "তাড়াতাড়ি, তাড়াতাড়ি! সবার সবসময় তাড়া।", "এই নে, জল।", "আহ্... ব্যস।", "ব্যস? ঠিক আছে। এবার মিষ্টি খা!"],
+      "r": {"teach_enough": "মানে ব্যস। কিন্তু ঠাকুমা শুনবে না!", "teach_water": "মানে জল। বেচারা!", "teach_quick": "মানে তাড়াতাড়ি!", "recall_quick": "দেখলি, আবার!", "recall_water": "এটা তো তুই জানিস!", "recall_enough": "এবার শুনবে তো?", "react_chilli": "একটুখানি নাকি!", "same": "আরে, এটা তো আমাদের মতোই!"}
+    },
+    "gu": {
+      "name": "Gujarati", "native": "ગુજરાતી", "tts": "gu-IN",
+      "cast": {"G": "pooja_gu_conversational", "B": "bhavik_gu_conversation", "F": "pooja_gu_customer"},
+      "words": {"enough": ["બસ", "bas", "bas"], "water": ["પાણી", "pāṇī", "paani"], "quick": ["જલ્દી", "jaldī", "jaldi"]},
+      "lines": ["આવ, બેસ! તને ભાવતું બનાવ્યું છે.", "વાહ દાદી! શું સુગંધ છે.", "થોડું વધારે લે.", "બસ દાદી! બસ!", "બસ? તેં તો કંઈ ખાધું જ નથી!", "આ લાલ લાલ શું છે?", "કંઈ નહીં. થોડુંક મરચું છે.", "પાણી! પાણી!", "પાણી? ઊભો રહે, આવું છું.", "જલ્દી દાદી! જલ્દી!", "જલ્દી, જલ્દી! બધાને હંમેશા ઉતાવળ હોય છે.", "આ લે, પાણી.", "હાશ... બસ.", "બસ? સારું. હવે મીઠાઈ ખા!"],
+      "r": {"teach_enough": "એટલે બસ. પણ દાદી ક્યાં માનવાનાં!", "teach_water": "એટલે પાણી. બિચારો!", "teach_quick": "એટલે જલ્દી!", "recall_quick": "જોયું, ફરીથી!", "recall_water": "આ તો તને આવડે છે!", "recall_enough": "આ વખતે માનશે?", "react_chilli": "થોડુંક, હં!", "same": "અરે, આ તો આપણા જેવું જ છે!"}
+    },
+    "pa": {
+      "name": "Punjabi", "native": "ਪੰਜਾਬੀ", "tts": "pa-IN",
+      "cast": {"G": "harpreet_pa_narration", "B": "anand_pa_conversation", "F": "shalini_hi_companion"},
+      "words": {"enough": ["ਬੱਸ", "bass", "bas"], "water": ["ਪਾਣੀ", "pāṇī", "paani"], "quick": ["ਛੇਤੀ", "chhētī", "chheti"]},
+      "lines": ["ਆ, ਬੈਠ! ਤੇਰੀ ਪਸੰਦ ਦਾ ਖਾਣਾ ਬਣਾਇਆ ਹੈ।", "ਵਾਹ ਦਾਦੀ! ਕਿੰਨੀ ਵਧੀਆ ਖੁਸ਼ਬੂ ਹੈ।", "ਥੋੜ੍ਹਾ ਹੋਰ ਲੈ।", "ਬੱਸ ਦਾਦੀ! ਬੱਸ!", "ਬੱਸ? ਤੂੰ ਤਾਂ ਕੁਝ ਖਾਧਾ ਹੀ ਨਹੀਂ!", "ਇਹ ਲਾਲ ਜਿਹਾ ਕੀ ਹੈ?", "ਕੁਝ ਨਹੀਂ। ਥੋੜ੍ਹੀ ਜਿਹੀ ਮਿਰਚ ਹੈ।", "ਪਾਣੀ! ਪਾਣੀ!", "ਪਾਣੀ? ਰੁਕ, ਆਉਂਦੀ ਹਾਂ।", "ਛੇਤੀ ਦਾਦੀ! ਛੇਤੀ!", "ਛੇਤੀ, ਛੇਤੀ! ਸਾਰਿਆਂ ਨੂੰ ਹਮੇਸ਼ਾ ਕਾਹਲੀ ਰਹਿੰਦੀ ਹੈ।", "ਆਹ ਲੈ, ਪਾਣੀ।", "ਆਹ... ਬੱਸ।", "ਬੱਸ? ਚੰਗਾ। ਹੁਣ ਮਿਠਾਈ ਖਾ!"],
+      "r": {"teach_enough": "ਮਤਲਬ ਬੱਸ। ਪਰ ਦਾਦੀ ਕਿੱਥੇ ਮੰਨਦੀ ਹੈ!", "teach_water": "ਮਤਲਬ ਪਾਣੀ। ਵਿਚਾਰਾ!", "teach_quick": "ਮਤਲਬ ਛੇਤੀ!", "recall_quick": "ਵੇਖਿਆ, ਫੇਰ!", "recall_water": "ਇਹ ਤਾਂ ਤੈਨੂੰ ਪਤਾ ਹੈ!", "recall_enough": "ਇਸ ਵਾਰ ਮੰਨੇਗੀ?", "react_chilli": "ਥੋੜ੍ਹੀ ਜਿਹੀ, ਹਾਂ!", "same": "ਓਏ, ਇਹ ਤਾਂ ਸਾਡੇ ਵਰਗਾ ਹੀ ਹੈ!"}
+    },
+    "od": {
+      "name": "Odia", "native": "ଓଡ଼ିଆ", "tts": "od-IN",
+      "cast": {"G": "barsha_or_stories", "B": "niranjan_or_companion", "F": "rashmita_or_companion"},
+      "words": {"enough": ["ବାସ୍", "bās", "bas"], "water": ["ପାଣି", "pāṇi", "paani"], "quick": ["ଜଲ୍ଦି", "jaldi", "jaldi"]},
+      "lines": ["ଆ, ବସ! ତୋ ପସନ୍ଦର ଖାଇବା କରିଛି।", "ବାଃ ଜେଜେମା! କି ସୁନ୍ଦର ବାସ୍ନା।", "ଆଉ ଟିକେ ନେ।", "ବାସ୍ ଜେଜେମା! ବାସ୍!", "ବାସ୍? ତୁ ତ କିଛି ଖାଇନୁ!", "ଏ ନାଲି ଜିନିଷଟା କଣ?", "କିଛି ନାହିଁ। ଟିକେ ଲଙ୍କା।", "ପାଣି! ପାଣି!", "ପାଣି? ରହ, ଆସୁଛି।", "ଜଲ୍ଦି ଜେଜେମା! ଜଲ୍ଦି!", "ଜଲ୍ଦି, ଜଲ୍ଦି! ସମସ୍ତଙ୍କର ସବୁବେଳେ ତରତର।", "ଏଇ ନେ, ପାଣି।", "ଆଃ... ବାସ୍।", "ବାସ୍? ଠିକ୍ ଅଛି। ଏବେ ମିଠା ଖା!"],
+      "r": {"teach_enough": "ମାନେ ବାସ୍। କିନ୍ତୁ ଜେଜେମା ଶୁଣିବେ ନାହିଁ!", "teach_water": "ମାନେ ପାଣି। ବିଚରା!", "teach_quick": "ମାନେ ଜଲ୍ଦି!", "recall_quick": "ଦେଖିଲୁ, ପୁଣି!", "recall_water": "ଏଇଟା ତ ତୁ ଜାଣିଛୁ!", "recall_enough": "ଏଥର ଶୁଣିବେ ତ?", "react_chilli": "ଟିକେ ବୋଲି!", "same": "ଆରେ, ଏଇଟା ତ ଆମ ଭଳି!"}
+    },
+    "en": {
+      "facts": {"enough": {"hi": "'Fair enough' मतलब, ठीक है, मान लिया।", "ta": "'Fair enough'னா, சரி, ஒத்துக்கறேன்னு அர்த்தம்."}, "water": {"hi": "पौधों को पानी देना भी यही कहलाता है!", "ta": "செடிக்கு தண்ணி ஊத்தறதையும் இப்படித்தான் சொல்வாங்க!"}, "quick": {"hi": "लोग अक्सर सिर्फ़ 'quick' बोल देते हैं!", "ta": "நிறைய பேர் 'quick'னு மட்டும்தான் சொல்வாங்க!"}},
+      "name": "English", "native": "English", "tts": "en-IN",
+      "cast": {"G": "roopa_en_conversational", "B": "dev_en_conversational", "F": "shalini_en_companion"},
+      "words": {"enough": ["Enough", "enough", "enough"], "water": ["Water", "water", "water"], "quick": ["Quickly", "quickly", "quickly"]},
+      "lines": ["Come, sit! I made your favourite.", "Wow, Grandma! It smells amazing.", "Have some more.", "Enough, Grandma! Enough!", "Enough? You haven't eaten anything!", "What is this red thing?", "Nothing. Just a little chilli.", "Water! Water!", "Water? Wait, I'm coming.", "Quickly, Grandma! Quickly!", "Quickly, quickly! Everyone is always in a hurry.", "Here, water.", "Ah... enough.", "Enough? Good. Now have some sweets!"],
+      "r": {"teach_enough": "means enough. Not that Grandma will listen!", "teach_water": "means water. Poor guy!", "teach_quick": "means quickly!", "recall_quick": "There it is again!", "recall_water": "You knew that one!", "recall_enough": "Think she'll listen this time?", "react_chilli": "A little, she says!", "same": "Hey, that's just like ours!"}
+    }
+  }
+}
