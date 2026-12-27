@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+review/
+__pycache__/
+.claude/
+node_modules/
