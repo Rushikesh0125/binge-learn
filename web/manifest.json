@@ -1,0 +1,614 @@
+{
+ "clips": {
+  "ta/l0": {
+   "src": "audio/ta/l0.mp3",
+   "dur": 2.697,
+   "h": "4ccc0d257377"
+  },
+  "ta/l1": {
+   "src": "audio/ta/l1.mp3",
+   "dur": 2.625,
+   "h": "ca63db96980c"
+  },
+  "ta/l2": {
+   "src": "audio/ta/l2.mp3",
+   "dur": 1.134,
+   "h": "91770c944877"
+  },
+  "ta/l3": {
+   "src": "audio/ta/l3.mp3",
+   "dur": 1.507,
+   "h": "c71b93533f85"
+  },
+  "ta/l4": {
+   "src": "audio/ta/l4.mp3",
+   "dur": 2.623,
+   "h": "8f7beaf3cc9e"
+  },
+  "ta/l5": {
+   "src": "audio/ta/l5.mp3",
+   "dur": 1.928,
+   "h": "9b402efb2905"
+  },
+  "ta/l6": {
+   "src": "audio/ta/l6.mp3",
+   "dur": 2.925,
+   "h": "7666da13a750"
+  },
+  "ta/l7": {
+   "src": "audio/ta/l7.mp3",
+   "dur": 1.222,
+   "h": "8ecbcec64d4d"
+  },
+  "ta/l8": {
+   "src": "audio/ta/l8.mp3",
+   "dur": 1.729,
+   "h": "493b6449d483"
+  },
+  "ta/l9": {
+   "src": "audio/ta/l9.mp3",
+   "dur": 1.655,
+   "h": "b4be6b520078"
+  },
+  "ta/l10": {
+   "src": "audio/ta/l10.mp3",
+   "dur": 3.692,
+   "h": "41e857a20125"
+  },
+  "ta/l11": {
+   "src": "audio/ta/l11.mp3",
+   "dur": 1.27,
+   "h": "7ce2b4b820f2"
+  },
+  "ta/l12": {
+   "src": "audio/ta/l12.mp3",
+   "dur": 1.415,
+   "h": "fb3e952586d9"
+  },
+  "ta/l13": {
+   "src": "audio/ta/l13.mp3",
+   "dur": 2.702,
+   "h": "fad00b3fdb85"
+  },
+  "ta/w_enough": {
+   "src": "audio/ta/w_enough.mp3",
+   "dur": 0.484,
+   "h": "e605b48011c6"
+  },
+  "ta/w_water": {
+   "src": "audio/ta/w_water.mp3",
+   "dur": 0.474,
+   "h": "9486262bc50c"
+  },
+  "ta/w_quick": {
+   "src": "audio/ta/w_quick.mp3",
+   "dur": 0.612,
+   "h": "3074bc38ae46"
+  },
+  "ta/r_teach_enough": {
+   "src": "audio/ta/r_teach_enough.mp3",
+   "dur": 2.698,
+   "h": "c5fff7391bd8"
+  },
+  "ta/r_teach_water": {
+   "src": "audio/ta/r_teach_water.mp3",
+   "dur": 1.647,
+   "h": "609a0136aaaa"
+  },
+  "ta/r_teach_quick": {
+   "src": "audio/ta/r_teach_quick.mp3",
+   "dur": 0.782,
+   "h": "bba0c7a969cd"
+  },
+  "ta/r_recall_quick": {
+   "src": "audio/ta/r_recall_quick.mp3",
+   "dur": 1.562,
+   "h": "b0880ab5dfb9"
+  },
+  "ta/r_recall_water": {
+   "src": "audio/ta/r_recall_water.mp3",
+   "dur": 1.107,
+   "h": "225a4a5094c1"
+  },
+  "ta/r_recall_enough": {
+   "src": "audio/ta/r_recall_enough.mp3",
+   "dur": 1.192,
+   "h": "78f7770f5fe4"
+  },
+  "ta/r_react_chilli": {
+   "src": "audio/ta/r_react_chilli.mp3",
+   "dur": 0.671,
+   "h": "1a9913b670b9"
+  },
+  "ta/r_same": {
+   "src": "audio/ta/r_same.mp3",
+   "dur": 1.677,
+   "h": "f6a2d4b72732"
+  },
+  "hi/l0": {
+   "src": "audio/hi/l0.mp3",
+   "dur": 3.058,
+   "h": "3f876c700ac4"
+  },
+  "hi/l1": {
+   "src": "audio/hi/l1.mp3",
+   "dur": 2.006,
+   "h": "f32ce7467edd"
+  },
+  "hi/l2": {
+   "src": "audio/hi/l2.mp3",
+   "dur": 0.925,
+   "h": "6fca7b3b5383"
+  },
+  "hi/l3": {
+   "src": "audio/hi/l3.mp3",
+   "dur": 1.404,
+   "h": "5bab4db29e87"
+  },
+  "hi/l4": {
+   "src": "audio/hi/l4.mp3",
+   "dur": 2.348,
+   "h": "b979c5c4c017"
+  },
+  "hi/l5": {
+   "src": "audio/hi/l5.mp3",
+   "dur": 1.022,
+   "h": "3d8fc0e86dea"
+  },
+  "hi/l6": {
+   "src": "audio/hi/l6.mp3",
+   "dur": 2.426,
+   "h": "b7c42bd7ad8b"
+  },
+  "hi/l7": {
+   "src": "audio/hi/l7.mp3",
+   "dur": 2.204,
+   "h": "c34437e96560"
+  },
+  "hi/l8": {
+   "src": "audio/hi/l8.mp3",
+   "dur": 2.305,
+   "h": "e4466c517b77"
+  },
+  "hi/l9": {
+   "src": "audio/hi/l9.mp3",
+   "dur": 1.53,
+   "h": "9028ddedfe85"
+  },
+  "hi/l10": {
+   "src": "audio/hi/l10.mp3",
+   "dur": 3.141,
+   "h": "f25263c82be2"
+  },
+  "hi/l11": {
+   "src": "audio/hi/l11.mp3",
+   "dur": 1.269,
+   "h": "97557323de41"
+  },
+  "hi/l12": {
+   "src": "audio/hi/l12.mp3",
+   "dur": 1.194,
+   "h": "8c8b0e71cc4b"
+  },
+  "hi/l13": {
+   "src": "audio/hi/l13.mp3",
+   "dur": 2.501,
+   "h": "c55c321c2446"
+  },
+  "hi/w_enough": {
+   "src": "audio/hi/w_enough.mp3",
+   "dur": 0.567,
+   "h": "4017d212a969"
+  },
+  "hi/w_water": {
+   "src": "audio/hi/w_water.mp3",
+   "dur": 0.491,
+   "h": "13d144759eff"
+  },
+  "hi/w_quick": {
+   "src": "audio/hi/w_quick.mp3",
+   "dur": 0.471,
+   "h": "01091cc74e02"
+  },
+  "hi/r_teach_enough": {
+   "src": "audio/hi/r_teach_enough.mp3",
+   "dur": 2.828,
+   "h": "3fca1e5e3df6"
+  },
+  "hi/r_teach_water": {
+   "src": "audio/hi/r_teach_water.mp3",
+   "dur": 2.584,
+   "h": "50b3e342fb77"
+  },
+  "hi/r_teach_quick": {
+   "src": "audio/hi/r_teach_quick.mp3",
+   "dur": 1.64,
+   "h": "f0725c1d715d"
+  },
+  "hi/r_recall_quick": {
+   "src": "audio/hi/r_recall_quick.mp3",
+   "dur": 1.454,
+   "h": "26ddc6c4d3f1"
+  },
+  "hi/r_recall_water": {
+   "src": "audio/hi/r_recall_water.mp3",
+   "dur": 1.616,
+   "h": "72edc6c40c75"
+  },
+  "hi/r_recall_enough": {
+   "src": "audio/hi/r_recall_enough.mp3",
+   "dur": 1.558,
+   "h": "320269298e3f"
+  },
+  "hi/r_react_chilli": {
+   "src": "audio/hi/r_react_chilli.mp3",
+   "dur": 1.837,
+   "h": "a794c5a1f39b"
+  },
+  "hi/r_same": {
+   "src": "audio/hi/r_same.mp3",
+   "dur": 3.095,
+   "h": "bd926c6cc00f"
+  },
+  "ta/f_hi_enough": {
+   "src": "audio/ta/f_hi_enough.mp3",
+   "dur": 1.572,
+   "h": "e660b0b2f0f1"
+  },
+  "ta/f_hi_water": {
+   "src": "audio/ta/f_hi_water.mp3",
+   "dur": 3.472,
+   "h": "ae979a2a5da7"
+  },
+  "ta/f_hi_quick": {
+   "src": "audio/ta/f_hi_quick.mp3",
+   "dur": 1.944,
+   "h": "03fb6a1fc0a0"
+  },
+  "ta/f_en_enough": {
+   "src": "audio/ta/f_en_enough.mp3",
+   "dur": 2.562,
+   "h": "9ad0638a36e8"
+  },
+  "ta/f_en_water": {
+   "src": "audio/ta/f_en_water.mp3",
+   "dur": 2.124,
+   "h": "ab1c2c86d0bc"
+  },
+  "ta/f_en_quick": {
+   "src": "audio/ta/f_en_quick.mp3",
+   "dur": 2.156,
+   "h": "703d623c3556"
+  },
+  "hi/f_ta_enough": {
+   "src": "audio/hi/f_ta_enough.mp3",
+   "dur": 2.661,
+   "h": "87cba69e98b4"
+  },
+  "hi/f_ta_water": {
+   "src": "audio/hi/f_ta_water.mp3",
+   "dur": 3.105,
+   "h": "9a52631eebfc"
+  },
+  "hi/f_ta_quick": {
+   "src": "audio/hi/f_ta_quick.mp3",
+   "dur": 2.404,
+   "h": "1519bf6a0341"
+  },
+  "hi/f_en_enough": {
+   "src": "audio/hi/f_en_enough.mp3",
+   "dur": 2.851,
+   "h": "6c117951be86"
+  },
+  "hi/f_en_water": {
+   "src": "audio/hi/f_en_water.mp3",
+   "dur": 3.226,
+   "h": "2e0c098d82ff"
+  },
+  "hi/f_en_quick": {
+   "src": "audio/hi/f_en_quick.mp3",
+   "dur": 2.583,
+   "h": "ea56cb6f36f2"
+  },
+  "en/l0": {
+   "src": "audio/en/l0.mp3",
+   "dur": 2.217,
+   "h": "28c6e9b68485"
+  },
+  "en/l1": {
+   "src": "audio/en/l1.mp3",
+   "dur": 3.45,
+   "h": "f9b2fd7c1b7d"
+  },
+  "en/l2": {
+   "src": "audio/en/l2.mp3",
+   "dur": 0.873,
+   "h": "905c6368a4bf"
+  },
+  "en/l3": {
+   "src": "audio/en/l3.mp3",
+   "dur": 2.167,
+   "h": "f9d42d60f522"
+  },
+  "en/l4": {
+   "src": "audio/en/l4.mp3",
+   "dur": 2.426,
+   "h": "b889b7f4f5e4"
+  },
+  "en/l5": {
+   "src": "audio/en/l5.mp3",
+   "dur": 1.199,
+   "h": "d4a348c47eff"
+  },
+  "en/l6": {
+   "src": "audio/en/l6.mp3",
+   "dur": 2.471,
+   "h": "2714d363e13e"
+  },
+  "en/l7": {
+   "src": "audio/en/l7.mp3",
+   "dur": 1.953,
+   "h": "ab16dcf1239f"
+  },
+  "en/l8": {
+   "src": "audio/en/l8.mp3",
+   "dur": 2.323,
+   "h": "565a52f74329"
+  },
+  "en/l9": {
+   "src": "audio/en/l9.mp3",
+   "dur": 2.762,
+   "h": "028342bc2d32"
+  },
+  "en/l10": {
+   "src": "audio/en/l10.mp3",
+   "dur": 3.209,
+   "h": "a631a5613eb0"
+  },
+  "en/l11": {
+   "src": "audio/en/l11.mp3",
+   "dur": 1.372,
+   "h": "7a8ff6c314c0"
+  },
+  "en/l12": {
+   "src": "audio/en/l12.mp3",
+   "dur": 1.144,
+   "h": "f0a901c2d445"
+  },
+  "en/l13": {
+   "src": "audio/en/l13.mp3",
+   "dur": 2.897,
+   "h": "fe98637c6c57"
+  },
+  "en/w_enough": {
+   "src": "audio/en/w_enough.mp3",
+   "dur": 0.604,
+   "h": "636db4539505"
+  },
+  "en/w_water": {
+   "src": "audio/en/w_water.mp3",
+   "dur": 0.552,
+   "h": "5cffb66d5f1d"
+  },
+  "en/w_quick": {
+   "src": "audio/en/w_quick.mp3",
+   "dur": 0.452,
+   "h": "140d94bd37a3"
+  },
+  "en/r_teach_enough": {
+   "src": "audio/en/r_teach_enough.mp3",
+   "dur": 3.48,
+   "h": "53f1fd35f631"
+  },
+  "en/r_teach_water": {
+   "src": "audio/en/r_teach_water.mp3",
+   "dur": 2.745,
+   "h": "e6bc68c8dce5"
+  },
+  "en/r_teach_quick": {
+   "src": "audio/en/r_teach_quick.mp3",
+   "dur": 1.398,
+   "h": "880bbd23ab86"
+  },
+  "en/r_recall_quick": {
+   "src": "audio/en/r_recall_quick.mp3",
+   "dur": 2.218,
+   "h": "a13ebe25058a"
+  },
+  "en/r_recall_water": {
+   "src": "audio/en/r_recall_water.mp3",
+   "dur": 1.389,
+   "h": "6e712fd58cbc"
+  },
+  "en/r_recall_enough": {
+   "src": "audio/en/r_recall_enough.mp3",
+   "dur": 1.889,
+   "h": "c74fa252cc47"
+  },
+  "en/r_react_chilli": {
+   "src": "audio/en/r_react_chilli.mp3",
+   "dur": 2.246,
+   "h": "33b46fedd3b5"
+  },
+  "en/r_same": {
+   "src": "audio/en/r_same.mp3",
+   "dur": 2.262,
+   "h": "1fa6c15c3d0d"
+  },
+  "en/f_ta_enough": {
+   "src": "audio/en/f_ta_enough.mp3",
+   "dur": 3.093,
+   "h": "2eeabcde5118"
+  },
+  "en/f_ta_water": {
+   "src": "audio/en/f_ta_water.mp3",
+   "dur": 3.301,
+   "h": "ace7b9a0a09a"
+  },
+  "en/f_ta_quick": {
+   "src": "audio/en/f_ta_quick.mp3",
+   "dur": 1.885,
+   "h": "de883a0b25fc"
+  },
+  "en/f_hi_enough": {
+   "src": "audio/en/f_hi_enough.mp3",
+   "dur": 3.722,
+   "h": "9f2706a64e16"
+  },
+  "en/f_hi_water": {
+   "src": "audio/en/f_hi_water.mp3",
+   "dur": 4.441,
+   "h": "bfe4d9e05f94"
+  },
+  "en/f_hi_quick": {
+   "src": "audio/en/f_hi_quick.mp3",
+   "dur": 1.854,
+   "h": "c0a3ac7ddfc8"
+  },
+  "ta/s_podhum": {
+   "src": "audio/ta/s_podhum.mp3",
+   "dur": 0.468,
+   "h": "75f37b0344d3"
+  },
+  "ta/s_podhumaa": {
+   "src": "audio/ta/s_podhumaa.mp3",
+   "dur": 0.596,
+   "h": "0f66d72bd7e5"
+  },
+  "ta/s_konjam": {
+   "src": "audio/ta/s_konjam.mp3",
+   "dur": 0.632,
+   "h": "46b1635edfa8"
+  },
+  "ta/s_thanni": {
+   "src": "audio/ta/s_thanni.mp3",
+   "dur": 0.489,
+   "h": "d6346503a43e"
+  },
+  "ta/s_seekkiram": {
+   "src": "audio/ta/s_seekkiram.mp3",
+   "dur": 0.587,
+   "h": "876edcd90068"
+  },
+  "ta/s_seekkiramaa": {
+   "src": "audio/ta/s_seekkiramaa.mp3",
+   "dur": 0.69,
+   "h": "7e2e34e29bd1"
+  },
+  "ta/s_podhum_paatti": {
+   "src": "audio/ta/s_podhum_paatti.mp3",
+   "dur": 0.791,
+   "h": "0193bb356cef"
+  },
+  "ta/s_varen": {
+   "src": "audio/ta/s_varen.mp3",
+   "dur": 0.491,
+   "h": "61b7ea97dd95"
+  },
+  "ta/s_vaa": {
+   "src": "audio/ta/s_vaa.mp3",
+   "dur": 0.352,
+   "h": "31e9a6a7d136"
+  },
+  "ta/s_konjam_thanni": {
+   "src": "audio/ta/s_konjam_thanni.mp3",
+   "dur": 1.01,
+   "h": "d64a4554de63"
+  },
+  "ta/s_appaadaa": {
+   "src": "audio/ta/s_appaadaa.mp3",
+   "dur": 0.731,
+   "h": "fe8dd2c92095"
+  },
+  "hi/p_ta_3_1": {
+   "src": "audio/hi/p_ta_3_1.mp3",
+   "dur": 2.835,
+   "h": "f0dbf5f169ab"
+  },
+  "hi/p_ta_4_1": {
+   "src": "audio/hi/p_ta_4_1.mp3",
+   "dur": 3.615,
+   "h": "ee75cbfbeff1"
+  },
+  "hi/p_ta_6_1": {
+   "src": "audio/hi/p_ta_6_1.mp3",
+   "dur": 2.94,
+   "h": "71e12865390d"
+  },
+  "hi/p_ta_7_1": {
+   "src": "audio/hi/p_ta_7_1.mp3",
+   "dur": 4.134,
+   "h": "b8550abd7071"
+  },
+  "hi/p_ta_8_1": {
+   "src": "audio/hi/p_ta_8_1.mp3",
+   "dur": 1.871,
+   "h": "82da558723fd"
+  },
+  "hi/p_ta_8_3": {
+   "src": "audio/hi/p_ta_8_3.mp3",
+   "dur": 1.664,
+   "h": "e1322de88481"
+  },
+  "hi/p_ta_10_0": {
+   "src": "audio/hi/p_ta_10_0.mp3",
+   "dur": 2.055,
+   "h": "e74ff7a01310"
+  },
+  "hi/p_ta_12_1": {
+   "src": "audio/hi/p_ta_12_1.mp3",
+   "dur": 1.822,
+   "h": "36c0138827a5"
+  },
+  "hi/p_ta_13_0": {
+   "src": "audio/hi/p_ta_13_0.mp3",
+   "dur": 2.894,
+   "h": "e8b92346c087"
+  },
+  "en/p_ta_3_1": {
+   "src": "audio/en/p_ta_3_1.mp3",
+   "dur": 3.172,
+   "h": "97872ac1c9f2"
+  },
+  "en/p_ta_4_0": {
+   "src": "audio/en/p_ta_4_0.mp3",
+   "dur": 0.586,
+   "h": "a57530ccede3"
+  },
+  "en/p_ta_4_2": {
+   "src": "audio/en/p_ta_4_2.mp3",
+   "dur": 2.627,
+   "h": "7b136dda9021"
+  },
+  "en/p_ta_6_1": {
+   "src": "audio/en/p_ta_6_1.mp3",
+   "dur": 2.628,
+   "h": "6f55ff346816"
+  },
+  "en/p_ta_7_1": {
+   "src": "audio/en/p_ta_7_1.mp3",
+   "dur": 3.015,
+   "h": "7f26706ddc13"
+  },
+  "en/p_ta_9_1": {
+   "src": "audio/en/p_ta_9_1.mp3",
+   "dur": 3.273,
+   "h": "8572cb5002df"
+  },
+  "en/p_ta_10_0": {
+   "src": "audio/en/p_ta_10_0.mp3",
+   "dur": 3.071,
+   "h": "238d96ee314b"
+  },
+  "en/p_ta_13_0": {
+   "src": "audio/en/p_ta_13_0.mp3",
+   "dur": 1.613,
+   "h": "88b0395b3142"
+  },
+  "ta/s_iru_varen": {
+   "src": "audio/ta/s_iru_varen.mp3",
+   "dur": 1.223,
+   "h": "9fad9f240fe3"
+  }
+ }
+}
